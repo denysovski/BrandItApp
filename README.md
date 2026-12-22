@@ -10,11 +10,13 @@ Choose a design, put in your photo and logo, and take away a finished post for e
 
 585 templates &nbsp;·&nbsp; 34 packs &nbsp;·&nbsp; 13 formats &nbsp;·&nbsp; 86 fonts
 
+[**Open BrandIt**](https://brandit-omega.vercel.app/) &nbsp;·&nbsp; [Browse the library](https://brandit-omega.vercel.app/studio/) &nbsp;·&nbsp; [Plans](https://brandit-omega.vercel.app/membership/)
+
 </div>
 
 ![Ten BrandIt templates](images/templates.jpg)
 
-This page is a showcase. BrandIt is a paid web app and its source code is private. The website opens soon.
+This page is a showcase. BrandIt is a paid web app and its source code is private. Plans open soon.
 
 ## How it works
 
