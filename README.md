@@ -40,21 +40,21 @@ Whole campaigns that already match: a fashion drop, a SaaS launch, a marathon we
 
 ![Basic, Pro and Lifetime plans](images/plans.jpg)
 
-### Basic, €5 a month
+### Basic, $5 a month
 
-€48 when you pay for a year, which is €4 a month.
+$48 when you pay for a year, which is $4 a month.
 
 - **Good:** the lowest price, 300 templates in every style, all formats, PNG and SVG export, commercial use.
 - **Less good:** no packs, 285 templates stay closed, and new templates are not included.
 
-### Pro, €15 a month
+### Pro, $15 a month
 
-€144 when you pay for a year, which is €12 a month.
+$144 when you pay for a year, which is $12 a month.
 
 - **Good:** all 585 templates, all 34 packs, and everything new while you subscribe.
 - **Less good:** access ends when you stop paying. What you made stays yours to use.
 
-### Lifetime, €49 once
+### Lifetime, $79 once
 
 - **Good:** everything in Pro, every future update, template and pack, and nothing to renew.
 - **Less good:** you pay the whole price at the start.
